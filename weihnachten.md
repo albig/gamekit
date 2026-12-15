@@ -47,9 +47,8 @@ ebenfalls an das Ende.
 
 Weil unser Weihnachtsmann nur am Boden hin- und herlaufen soll, setzen wir **vy** auf **0**. So kann er nicht nach oben abheben.
 
-hint~
+- :paper plane: Ziehe ``||sprites:setze [weihnachtsmann] bleibe auf dem Display [EIN]||`` an das Ende von ``||loops(noclick):beim Start||``. Der Block sorgt dafür, dass er nicht aus dem Bild läuft.
 
-💡 _Der Block ``||sprites:setze [weihnachtsmann] bleibt im Bild [AN]||`` sorgt dafür, dass er nicht aus dem Bild läuft._
 
 
 #### ~ tutorialhint
@@ -184,7 +183,7 @@ game.onUpdateInterval(1000, function () {
 ``||sprites:wenn [sprite] vom Typ [Player] [otherSprite] vom Typ [Food] berührt||`` <br/>
 in einen **freien Bereich** deines Arbeitsbereichs.
 
-- :paper plane: Ziehe ``||sprites:lösche [otherSprite]||`` in den neuen Block. So verschwindet das gefangene Geschenk.
+- :paper plane: Ziehe ``||sprites:zerstöre [mySprite]||`` in den neuen Block. Ziehe die Variable `otherSprite` auf den Block. Dann verschwindet das gefangene Geschenk. Du kannst mit **⊕** auch Effekte auswählen.
 
 - :id card: Öffne ``||info:Info||`` und ziehe <br/>
 ``||info:ändere Punktestand um [1]||`` <br/>
@@ -279,7 +278,7 @@ Kohlestücke fallen genauso herunter wie die Geschenke – aber wer sie fängt, 
 ---
 
 - :id card: Ziehe aus ``||info:Info||`` den Block <br/>
-``||info:setze Leben auf [3]||`` <br/>
+``||info:setze Anzahl Leben auf [3]||`` <br/>
 in den ``||loops(noclick):beim Start||``-Block.
 
 - :circle: Ziehe einen dritten ``||game:wenn Spiel aktualisiert alle [500] ms||``-Block in einen freien Bereich und trage **1500** ein.
@@ -295,7 +294,7 @@ in den ``||loops(noclick):beim Start||``-Block.
 ``||sprites:wenn [sprite] vom Typ [Player] [otherSprite] vom Typ [Enemy] berührt||``-Block <br/>
 in einen freien Bereich.
 
-- :paper plane: Ziehe ``||sprites:lösche [otherSprite]||`` hinein.
+- :paper plane: Ziehe ``||sprites:zerstöre [otherSprite]||`` hinein.
 
 - :id card: Ziehe ``||info:ändere Leben um [-1]||`` hinein und trage **-1** ein.
 
